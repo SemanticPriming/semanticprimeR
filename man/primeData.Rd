@@ -15,8 +15,8 @@ SPAML project.
    \item{location}{a download link for the most recent data.}
  }
 
-Please note: we are currently on v1.0.1 for the data from
-the project.
+Please note: the item, priming, trial, participant and full data links
+point to the latest data release of the project.
 }
 \usage{
 data(primeData)
