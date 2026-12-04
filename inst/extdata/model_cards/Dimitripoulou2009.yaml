@@ -12,7 +12,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: greek
-  n_rows_csv: 268
+  n_rows_csv: 260
 variables:
   word_columns:
   - word_greek
