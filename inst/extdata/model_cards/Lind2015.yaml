@@ -16,8 +16,10 @@ dataset:
 variables:
   word_columns:
   - word_norwegian
+  - word_norwegian_with_article
   raw_columns:
   - word_norwegian
+  - word_norwegian_with_article
   - translate_word_english
   - pos
   - imagine_category

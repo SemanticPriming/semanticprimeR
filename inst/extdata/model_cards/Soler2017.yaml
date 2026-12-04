@@ -11,7 +11,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: spanish
-  n_rows_csv: 272
+  n_rows_csv: 269
 variables:
   word_columns:
   - word_spanish

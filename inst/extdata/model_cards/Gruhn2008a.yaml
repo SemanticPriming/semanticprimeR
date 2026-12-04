@@ -12,7 +12,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: german
-  n_rows_csv: 202
+  n_rows_csv: 200
 variables:
   word_columns:
   - word_german

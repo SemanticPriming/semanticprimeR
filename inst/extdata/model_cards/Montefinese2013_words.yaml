@@ -11,7 +11,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: italian
-  n_rows_csv: 160
+  n_rows_csv: 120
 variables:
   word_columns:
   - word_italian

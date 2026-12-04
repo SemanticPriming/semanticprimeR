@@ -34,6 +34,10 @@ Datasets are too large to ship inside the R package, so `import_lab()` downloads
 
 **Maintainers:** adding or updating a dataset does *not* require a new package version — cut a new `data-vX.Y.Z` GitHub release (with a matching Zenodo DOI) whenever `datasets/completed/` changes, independent of the package's own release cycle. Since `import_lab()` resolves "latest" dynamically, no code change is needed after a new data release — the pin only needs touching if you want a *default* other than "most recent."
 
+## Withdrawn datasets
+
+- `Khanna2011_1` (Khanna & Cortese, 2011, supplement 1) is withdrawn pending a corrected file from the authors. Its age-of-acquisition column does not line up with the words and meanings, and the error is in the publisher's supplement (`13428_2010_27_MOESM1_ESM.xls`). `item_zscore` follows the same column. It was removed in `data-v1.6`; earlier data releases still contain it, so do not use it from them. `Khanna2011_2` is not affected.
+
 ## Related projects
 
 - SPAML: 

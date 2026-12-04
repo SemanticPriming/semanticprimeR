@@ -11,7 +11,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: dutch
-  n_rows_csv: 716
+  n_rows_csv: 672
 variables:
   word_columns:
   - word_dutch

@@ -18,7 +18,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: german, english
-  n_rows_csv: 7710
+  n_rows_csv: 824
 variables:
   word_columns:
   - word_german

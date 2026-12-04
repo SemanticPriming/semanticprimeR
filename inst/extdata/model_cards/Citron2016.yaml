@@ -13,7 +13,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: idiom_german, idiom_english
-  n_rows_csv: 621
+  n_rows_csv: 619
 variables:
   word_columns:
   - word_idiom_german

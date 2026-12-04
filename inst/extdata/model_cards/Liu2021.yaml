@@ -11,7 +11,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: chinese_simplified
-  n_rows_csv: 2062
+  n_rows_csv: 2061
 variables:
   word_columns:
   - word_chinese_simplified

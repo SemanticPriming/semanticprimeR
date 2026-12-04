@@ -11,7 +11,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: english_acronym
-  n_rows_csv: 321
+  n_rows_csv: 319
 variables:
   word_columns:
   - word_english_acronym

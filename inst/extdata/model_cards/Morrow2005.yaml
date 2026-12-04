@@ -12,7 +12,7 @@ citation:
   source: crossref
 dataset:
   language_from_columns: english
-  n_rows_csv: 889
+  n_rows_csv: 888
 variables:
   word_columns:
   - word_english
