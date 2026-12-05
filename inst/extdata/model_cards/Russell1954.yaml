@@ -1,0 +1,27 @@
+bibtex: Russell1954
+parent_bibtex: ~
+citation:
+  author: 'Wallace A. Russell, James J. Jenkins'
+  year: 1954
+  title: 'The complete Minnesota norms for responses to 100 words from the Kent-Rosanoff word association test'
+  journal: 'Technical Report No. 11, University of Minnesota'
+  volume: []
+  pages: []
+  doi: '10.1016/c2013-0-11324-4'
+  source: manual
+  data_url: https://doi.org/10.6084/m9.figshare.12765788.v1
+  data_citation: 'Stevenson, Ian (2020). Historical Word Association Norms. figshare. Dataset.'
+  data_license: CC BY
+dataset:
+  language_from_columns: english_cue, english_response
+  n_rows_csv: 4517
+variables:
+  word_columns:
+  - word_english_cue
+  - word_english_response
+  raw_columns:
+  - word_english_cue
+  - word_english_response
+  - association_n
+  flags:
+    assoc: yes

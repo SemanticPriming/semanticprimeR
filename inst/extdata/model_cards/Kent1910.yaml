@@ -1,0 +1,28 @@
+bibtex: Kent1910
+parent_bibtex: ~
+citation:
+  author: 'Grace Helen Kent, A. J. Rosanoff'
+  year: 1910
+  title: 'A study of association in insanity'
+  journal: 'American Journal of Psychiatry'
+  volume: '67'
+  pages: '37-96'
+  doi: '10.1176/ajp.67.1.37'
+  source: crossref
+  data_url: https://doi.org/10.6084/m9.figshare.12765788.v1
+  data_citation: 'Stevenson, Ian (2020). Historical Word Association Norms. figshare. Dataset.'
+  data_license: CC BY
+dataset:
+  language_from_columns: english_cue, english_response
+  n_rows_csv: 14596
+variables:
+  word_columns:
+  - word_english_cue
+  - word_english_response
+  raw_columns:
+  - word_english_cue
+  - word_english_response
+  - cue_order
+  - association_n
+  flags:
+    assoc: yes

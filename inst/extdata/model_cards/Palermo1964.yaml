@@ -1,0 +1,47 @@
+bibtex: Palermo1964
+parent_bibtex: ~
+citation:
+  author: 'David S. Palermo, James J. Jenkins'
+  year: 1964
+  title: 'Word association norms: grade school through college'
+  journal: 'University of Minnesota Press'
+  volume: []
+  pages: []
+  doi: ~
+  source: manual
+  data_url: https://doi.org/10.6084/m9.figshare.12765788.v1
+  data_citation: 'Stevenson, Ian (2020). Historical Word Association Norms. figshare. Dataset.'
+  data_license: CC BY
+dataset:
+  language_from_columns: english_cue, english_response
+  n_rows_csv: 16988
+  notes: 'The source file (figshare) listed two response lists under the cue "on". The second
+    list (101 rows, beginning with the response "All") was relabeled as the cue "only",
+    based on its responses and totals. A single row under the cue "life" (response "Put down"), found among the
+    "lift" responses, was changed to "lift". Neither change has been checked against
+    the printed book.'
+variables:
+  word_columns:
+  - word_english_cue
+  - word_english_response
+  raw_columns:
+  - word_english_cue
+  - word_english_response
+  - association_n_grade4_male
+  - association_n_grade4_female
+  - association_n_grade5_male
+  - association_n_grade5_female
+  - association_n_grade6_male
+  - association_n_grade6_female
+  - association_n_grade7_male
+  - association_n_grade7_female
+  - association_n_grade8_male
+  - association_n_grade8_female
+  - association_n_grade10_male
+  - association_n_grade10_female
+  - association_n_grade12_male
+  - association_n_grade12_female
+  - association_n_college_male
+  - association_n_college_female
+  flags:
+    assoc: yes

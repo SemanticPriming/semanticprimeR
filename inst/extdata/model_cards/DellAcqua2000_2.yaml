@@ -21,22 +21,22 @@ variables:
   - translate_word_english
   - familiar_mean
   - familiar_mean_italian
-  - familiar_mean_american
-  - familiar_mean_french
-  - familiar_mean_spansih
+  - comparison_familiar_mean_american
+  - comparison_familiar_mean_french
+  - comparison_familiar_mean_spanish
   - aoa_mean
   - aoa_mean_italian
-  - aoa_mean_american
-  - aoa_mean_french
+  - comparison_aoa_mean_american
+  - comparison_aoa_mean_french
   - h
   - h_italian
-  - h_american
-  - h_french
-  - h_spanish
+  - comparison_h_american
+  - comparison_h_french
+  - comparison_h_spanish
   - frequency
-  - frequency_american
-  - frequency_french
-  - frequency_spanish
+  - comparison_frequency_american
+  - comparison_frequency_french
+  - comparison_frequency_spanish
   flags:
     aoa: yes
     familiar: yes

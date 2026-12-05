@@ -1,0 +1,32 @@
+bibtex: White2004
+parent_bibtex: ~
+citation:
+  author: 'Katherine K. White, Lise Abrams'
+  year: 2004
+  title: 'Free associations and dominance ratings of homophones for young and older adults'
+  journal: 'Behavior Research Methods, Instruments, & Computers'
+  volume: '36'
+  pages: '408-420'
+  doi: '10.3758/bf03195589'
+  source: crossref
+  data_url: https://doi.org/10.6084/m9.figshare.12765788.v1
+  data_citation: 'Stevenson, Ian (2020). Historical Word Association Norms. figshare. Dataset.'
+  data_license: CC BY
+dataset:
+  language_from_columns: english_cue, english_response
+  n_rows_csv: 1048
+variables:
+  word_columns:
+  - word_english_cue
+  - word_english_response
+  raw_columns:
+  - word_english_cue
+  - word_english_response
+  - association_total_young
+  - association_percent_young
+  - association_n_young
+  - association_total_old
+  - association_percent_old
+  - association_n_old
+  flags:
+    assoc: yes
