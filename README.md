@@ -37,7 +37,16 @@ Datasets are too large to ship inside the R package, so `import_lab()` downloads
 ## Withdrawn datasets
 
 - `Khanna2011_1` (Khanna & Cortese, 2011, supplement 1) is withdrawn pending a corrected file from the authors. Its age-of-acquisition column does not line up with the words and meanings, and the error is in the publisher's supplement (`13428_2010_27_MOESM1_ESM.xls`). `item_zscore` follows the same column. It was removed in `data-v1.6`; earlier data releases still contain it, so do not use it from them. `Khanna2011_2` is not affected.
-- `Russell1970` is withdrawn pending an official copy of the source. The file did not contain Russell's (1970) German word association norms; it held the `Schroder2012` category norms, which are not affected. It is removed from the next data release; earlier data releases still contain it, so do not use it from them.
+- `Russell1970` is withdrawn pending an official copy of the source. The file did not contain Russell's (1970) German word association norms; it held the `Schroder2012` category norms, which are not affected. It was removed in `data-v1.7`; earlier data releases still contain it, so do not use it from them.
+
+## Corrected datasets
+
+These files were wrong or incomplete before `data-v1.8`. Earlier data releases still contain the old versions, so do not use them from those. The `data-v1.8` release notes give the details.
+
+- Wrong language label: `Soares2012` and `Marques2004` (Portuguese), `Alario1999` (French).
+- Wrong data: `Desrochers2010` held the French `Desrochers2009` norms instead of the Spanish ones.
+- Missing or damaged data: `Fearnley1997`, `DeDeyne2008` (also a corrected citation), `Davies2016a_en`, `Davies2016a_es`, `VanderGoten1999`.
+- Rounded values or small errors: `Brysbaert2017`, `Navarrete2019`, `Jasmin2012`, `Heise1965`.
 
 ## Related projects
 

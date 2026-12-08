@@ -6,7 +6,7 @@ LAB_RELEASES_API <- paste0(
 # Fallback data release, used when the "latest data-* release" lookup
 # fails (e.g. offline, GitHub API rate limit). Update this whenever a new
 # data-* release is cut so offline/rate-limited users still get current data.
-LEGACY_DATA_RELEASE_TAG <- "data-v1.7"
+LEGACY_DATA_RELEASE_TAG <- "data-v1.8"
 
 # Resolve the tag of the most recent release whose name starts with
 # "data-" (e.g. "data-v0.0.2"). Falls back to the legacy tag on any
