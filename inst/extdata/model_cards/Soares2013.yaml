@@ -1,0 +1,45 @@
+bibtex: Soares2013
+parent_bibtex: ~
+citation:
+  author: Ana Paula Soares, Ana P. Pinheiro, Ana Costa, Carla Sofia Frade, Montserrat
+    Comesaña, Rita Pureza
+  year: 2013
+  title: 'Affective auditory stimuli: Adaptation of the International Affective Digitized
+    Sounds (IADS-2) for European Portuguese'
+  journal: Behavior Research Methods
+  volume: '45'
+  pages: 1168-1181
+  doi: 10.3758/s13428-012-0310-1
+  source: crossref
+dataset:
+  language_from_columns: portuguese
+  n_rows_csv: 167
+variables:
+  word_columns:
+  - sound_portuguese
+  raw_columns:
+  - sound_number
+  - translate_sound_english
+  - sound_portuguese
+  - valence_mean
+  - valence_sd
+  - valence_mean_women
+  - valence_sd_women
+  - valence_mean_men
+  - valence_sd_men
+  - arousal_mean
+  - arousal_sd
+  - arousal_mean_women
+  - arousal_sd_women
+  - arousal_mean_men
+  - arousal_sd_men
+  - dominance_mean
+  - dominance_sd
+  - dominance_mean_women
+  - dominance_sd_women
+  - dominance_mean_men
+  - dominance_sd_men
+  flags:
+    arousal: yes
+    dominate: yes
+    valence: yes

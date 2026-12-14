@@ -48,6 +48,10 @@ These files were wrong or incomplete before `data-v1.8`. Earlier data releases s
 - Missing or damaged data: `Fearnley1997`, `DeDeyne2008` (also a corrected citation), `Davies2016a_en`, `Davies2016a_es`, `VanderGoten1999`.
 - Rounded values or small errors: `Brysbaert2017`, `Navarrete2019`, `Jasmin2012`, `Heise1965`.
 
+These files were wrong before `data-v1.9`:
+
+- `Soares2012` held the European Portuguese sound norms (IADS-2, 167 sounds) instead of the word norms (ANEW, 1,034 words). It now holds the word norms, and the sound norms are a new dataset, `Soares2013`.
+
 ## Related projects
 
 - SPAML: 
